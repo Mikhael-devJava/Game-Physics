@@ -5,6 +5,8 @@ description: Creates, adjusts, and troubleshoots physically plausible character 
 
 # Game Physics
 
+> **Experimental:** This skill has not yet been validated in real agent workflows or game engines. Some calculation unit tests exist, but end-to-end behavior remains untested.
+
 Prioritize movement physics while respecting the requested gameplay style.
 
 ## Workflow

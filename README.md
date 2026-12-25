@@ -1,5 +1,7 @@
 # Game Physics
 
+> **Experimental:** This skill has not yet been validated in real agent workflows or game engines. Some calculation unit tests exist, but end-to-end behavior remains untested.
+
 An open-source skill for AI agents working on physically plausible character movement in 2D and 3D games.
 
 ## Coverage
