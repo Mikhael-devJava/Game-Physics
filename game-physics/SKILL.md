@@ -17,10 +17,19 @@ Prioritize movement physics while respecting the requested gameplay style.
    - Balance and ragdolls: `references/reactions.md`
    - Acrobatics and parkour: `references/acrobatics.md`
    - Fictional abilities: `references/fictional-powers.md`
+   - Running and jumping: `references/running-jumping.md`
+   - Eyes, shoulders, limbs, and whole-body coordination: `references/body-coordination.md`
+   - Hair and secondary motion: `references/secondary-motion.md`
+   - Quality checks and profiling: `references/motion-quality.md`
+   - Research references: `references/research.md`
    - Engine integration: `references/engines.md`
    - Troubleshooting movement: `references/debugging.md`
 4. Use `scripts/physics.py` for reference calculations.
 5. Verify results at 30, 60, and 144 rendering FPS where practical, keeping the physics step constant. Report untested behavior.
+
+## Motion quality
+
+For high-fidelity movement, coordinate the root, pelvis, spine, shoulders, limbs, feet, head, and eyes. Use secondary simulation only where it supports the primary motion. Check contact stability, joint limits, continuity, and performance on the target rig. Do not promise perfect realism without engine validation.
 
 ## Principles
 - Model changes in velocity through forces or impulses.
