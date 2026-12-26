@@ -1,6 +1,6 @@
 ---
 name: game-physics
-description: Creates, adjusts, and troubleshoots physically plausible character movement in 2D and 3D games, including locomotion, jumps, landings, balance, ragdolls, acrobatics, and fictional abilities in Unity, Godot, Unreal, or custom engines. Use for game character movement and physics integration tasks.
+description: Creates, adjusts, and troubleshoots physically plausible character movement in 2D and 3D games, including locomotion, jumps, landings, balance, ragdolls, acrobatics, and fictional abilities in Roblox Studio, Unity, Godot, Unreal, or custom engines. Use for game character movement and physics integration tasks.
 ---
 
 # Game Physics
@@ -22,6 +22,7 @@ Prioritize movement physics while respecting the requested gameplay style.
    - Hair and secondary motion: `references/secondary-motion.md`
    - Quality checks and profiling: `references/motion-quality.md`
    - Research references: `references/research.md`
+   - Roblox Studio and Luau: `references/roblox.md`
    - Engine integration: `references/engines.md`
    - Troubleshooting movement: `references/debugging.md`
 4. Use `scripts/physics.py` for reference calculations.
