@@ -8,7 +8,7 @@ An open-source skill for AI agents working on physically plausible character mov
 - Locomotion, friction, turning, jumping, drag, and landing
 - Balance, impact animation, and active ragdolls
 - Acrobatics, parkour, and fictional abilities
-- Unity, Godot, Unreal, and custom engines
+- Unity, Godot, Unreal,Roblox Studio and custom engines
 
 ## Installation
 Copy the `game-physics/` directory into your agent's skills directory (for Claude Code, `.claude/skills/`).
