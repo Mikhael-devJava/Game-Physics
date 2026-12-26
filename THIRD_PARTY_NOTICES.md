@@ -6,7 +6,7 @@ The project is distributed under the MIT license. See LICENSE for the existing c
 
 The local LICENSE files credit Mikhael. The creator reports that the project code was written by them with assistance from AI tools. This statement records the creator's account of the code's origin.
 
-No separate third-party attribution records were identified in the local license and credit notices reviewed. The origin and permissions for all material have not been independently verified.
+No separate third-party attribution records were identified in the local license and credit notices reviewed.
 
 ## Adding external material
 
