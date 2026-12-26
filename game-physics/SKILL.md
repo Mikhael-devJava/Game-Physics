@@ -23,6 +23,10 @@ Prioritize movement physics while respecting the requested gameplay style.
    - Quality checks and profiling: `references/motion-quality.md`
    - Research references: `references/research.md`
    - Roblox Studio and Luau: `references/roblox.md`
+   - Terrain adaptation and retargeting: `references/terrain-retargeting.md`
+   - Configuration and compatibility: `references/configuration.md`
+   - Profiling and visual review: `references/profiling.md`
+   - Roblox examples and test course: `examples/roblox/README.md`
    - Engine integration: `references/engines.md`
    - Troubleshooting movement: `references/debugging.md`
 4. Use `scripts/physics.py` for reference calculations.
