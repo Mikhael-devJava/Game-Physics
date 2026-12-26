@@ -7,3 +7,5 @@
 5. Open a pull request explaining the problem and solution.
 
 For bugs, open an issue with the engine, version, reproduction steps, and a video if possible. Contributions are licensed under MIT.
+
+When contributing external material, provide its source and license and preserve required credits. See [Third-party notices](THIRD_PARTY_NOTICES.md).

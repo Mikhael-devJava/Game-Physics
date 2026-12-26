@@ -26,3 +26,5 @@ Biomechanical values are starting points, not measurements. The tests cover calc
 
 ## License
 [MIT](LICENSE)
+
+See [Third-party notices](THIRD_PARTY_NOTICES.md) for attribution status.
